@@ -6,7 +6,7 @@
     <ProjectGuid>{B87CD443-B907-4DA7-A522-731BA63465F8}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>TestDrivenDevelopement.Core.Tests</RootNamespace>
+    <RootNamespace>TestDrivenDevelopement.Core</RootNamespace>
     <AssemblyName>TestDrivenDevelopement.Core.Tests</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
@@ -52,11 +52,13 @@
     <PackageReference Include="coverlet.collector" Version="1.0.1" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="LoginRequest.cs" />
-    <Compile Include="LoginResponse.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="TeachingPlatformRequestProcessor.cs" />
-    <Compile Include="TeachingPlatformRequestProcessorTest.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TestDrivenDevelopement.Core\TestDrivenDevelopement.Core.csproj">
+      <Project>{1dbaa915-9569-4288-ae3e-b8311ddcf6c3}</Project>
+      <Name>TestDrivenDevelopement.Core</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
